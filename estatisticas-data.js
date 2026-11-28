@@ -576,7 +576,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "CHICO",
+      "jogador": "João Vitor 'Chico'",
       "society": {
         "jogos": 6,
         "gols": 1
@@ -6185,7 +6185,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "CHICO",
+      "jogador": "João Vitor 'Chico'",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -7921,7 +7921,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "CHICO",
+      "jogador": "João Vitor 'Chico'",
       "society": {
         "jogos": 4,
         "gols": 1
@@ -9657,7 +9657,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2024,
-      "jogador": "CHICO",
+      "jogador": "João Vitor 'Chico'",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -11281,7 +11281,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "CHICO",
+      "jogador": "João Vitor 'Chico'",
       "society": {
         "jogos": 1,
         "gols": 0
