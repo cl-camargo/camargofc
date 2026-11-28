@@ -333,7 +333,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "BRAGA",
+      "jogador": "GUSTAVO BRAGA",
       "society": {
         "jogos": 1,
         "gols": 1
@@ -414,7 +414,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "CAIO",
+      "jogador": "CAIO ROCHA",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -1116,7 +1116,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "ERIC",
+      "jogador": "ERIC FERNANDO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -1170,7 +1170,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "FELIPE",
+      "jogador": "FELIPE ALMEIDA",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -1332,7 +1332,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "GERSON",
+      "jogador": "GERSON FEIN",
       "society": {
         "jogos": 10,
         "gols": 4
@@ -1359,7 +1359,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "GILSON",
+      "jogador": "GILSON GABRIEL",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -1629,7 +1629,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "society": {
         "jogos": 4,
         "gols": 0
@@ -1710,7 +1710,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JEFERSON",
+      "jogador": "JEFERSON JUNIOR",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -1926,7 +1926,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO RICARDO",
+      "jogador": "JOAO RICARDO 'TRACAJÁ'",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -2142,7 +2142,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOÃO VICTOR \"COLOMBIANO\"",
+      "jogador": "JOAO VITOR COLOMBIANO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -2898,7 +2898,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "MAX",
+      "jogador": "MACKSON \"MAX\"",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -2952,7 +2952,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "MURILO",
+      "jogador": "MURILO GABRIEL",
       "society": {
         "jogos": 2,
         "gols": 0
@@ -3114,7 +3114,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "PEDRO HENRIQUE",
+      "jogador": "PEDRO HENRIQUE B.",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -3141,7 +3141,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "PHELIPE",
+      "jogador": "PHELIPE HENRIQUE",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -3492,7 +3492,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "UCHOA",
+      "jogador": "HEYRTHON UCHOA",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -4140,7 +4140,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "WELLYSON (Gol)",
+      "jogador": "WELLYSON MARANHÃO (Gol)",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -5513,7 +5513,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2021,
-      "jogador": "MURILO",
+      "jogador": "MURILO GABRIEL",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -5849,7 +5849,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2021,
-      "jogador": "WELLYSON (Gol)",
+      "jogador": "WELLYSON MARANHÃO (Gol)",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -6409,7 +6409,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "FELIPE",
+      "jogador": "FELIPE ALMEIDA",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -6465,7 +6465,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "GERSON",
+      "jogador": "GERSON FEIN",
       "society": {
         "jogos": 10,
         "gols": 4
@@ -6577,7 +6577,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -6633,7 +6633,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "JEFERSON",
+      "jogador": "JEFERSON JUNIOR",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -6689,7 +6689,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "JOAO RICARDO",
+      "jogador": "JOAO RICARDO 'TRACAJÁ'",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -7193,7 +7193,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "MURILO",
+      "jogador": "MURILO GABRIEL",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -7781,7 +7781,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "BRAGA",
+      "jogador": "GUSTAVO BRAGA",
       "society": {
         "jogos": 1,
         "gols": 1
@@ -8089,7 +8089,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "FELIPE",
+      "jogador": "FELIPE ALMEIDA",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -8229,7 +8229,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "GILSON",
+      "jogador": "GILSON GABRIEL",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -8369,7 +8369,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "society": {
         "jogos": 2,
         "gols": 0
@@ -8453,7 +8453,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "JOAO RICARDO",
+      "jogador": "JOAO RICARDO 'TRACAJÁ'",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -8593,7 +8593,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "JOÃO VICTOR \"COLOMBIANO\"",
+      "jogador": "JOAO VITOR COLOMBIANO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -9097,7 +9097,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "PEDRO HENRIQUE",
+      "jogador": "PEDRO HENRIQUE B.",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -9853,7 +9853,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2024,
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "society": {
         "jogos": 2,
         "gols": 0
@@ -9881,7 +9881,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2024,
-      "jogador": "JEFERSON",
+      "jogador": "JEFERSON JUNIOR",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -10245,7 +10245,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2024,
-      "jogador": "UCHOA",
+      "jogador": "HEYRTHON UCHOA",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -10525,7 +10525,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2025,
-      "jogador": "ERIC",
+      "jogador": "ERIC FERNANDO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -10637,7 +10637,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2025,
-      "jogador": "JEFERSON",
+      "jogador": "JEFERSON JUNIOR",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -10861,7 +10861,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2025,
-      "jogador": "MAX",
+      "jogador": "MACKSON \"MAX\"",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -10945,7 +10945,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2025,
-      "jogador": "PHELIPE",
+      "jogador": "PHELIPE HENRIQUE",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -11085,7 +11085,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2025,
-      "jogador": "UCHOA",
+      "jogador": "HEYRTHON UCHOA",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -11225,7 +11225,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "CAIO",
+      "jogador": "CAIO ROCHA",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -11561,7 +11561,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -12267,7 +12267,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "golsSofridos": 3,
       "jogosNoGol": 2,
       "minutos": 60,
@@ -12294,7 +12294,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "golsSofridos": 4,
       "jogosNoGol": 2,
       "minutos": 60,
@@ -12330,7 +12330,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2024,
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "golsSofridos": 7,
       "jogosNoGol": 3,
       "minutos": 130,
@@ -12355,7 +12355,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "IAGO",
+      "jogador": "IAGO MILHOMEM",
       "golsSofridos": 4,
       "jogosNoGol": 2,
       "minutos": 100,
