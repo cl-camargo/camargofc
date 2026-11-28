@@ -2736,7 +2736,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "MATHEUS CUZINHO",
+      "jogador": "MATHEUS RODRIGUES",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -2844,7 +2844,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "MATHEUSINHO",
+      "jogador": "MATHEUS BEZERRA",
       "society": {
         "jogos": 7,
         "gols": 0
@@ -5457,7 +5457,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2021,
-      "jogador": "MATHEUSINHO",
+      "jogador": "MATHEUS BEZERRA",
       "society": {
         "jogos": 3,
         "gols": 0
@@ -7137,7 +7137,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "MATHEUSINHO",
+      "jogador": "MATHEUS BEZERRA",
       "society": {
         "jogos": 3,
         "gols": 0
@@ -8901,7 +8901,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "MATHEUS CUZINHO",
+      "jogador": "MATHEUS RODRIGUES",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -8929,7 +8929,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "MATHEUSINHO",
+      "jogador": "MATHEUS BEZERRA",
       "society": {
         "jogos": 1,
         "gols": 0
