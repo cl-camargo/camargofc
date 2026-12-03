@@ -4086,7 +4086,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "LUIZ NOGUEIRA",
+      "jogador": "LUIZ HENRIQUE NOGUEIRA",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -12008,7 +12008,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "LUIZ NOGUEIRA",
+      "jogador": "LUIZ HENRIQUE NOGUEIRA",
       "society": {
         "jogos": 0,
         "gols": 0
