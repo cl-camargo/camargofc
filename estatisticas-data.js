@@ -4113,7 +4113,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "VICTOR GABRIEL",
+      "jogador": "VICTOR GABRIEL S.",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -12036,7 +12036,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "VICTOR GABRIEL",
+      "jogador": "VICTOR GABRIEL S.",
       "society": {
         "jogos": 0,
         "gols": 0
