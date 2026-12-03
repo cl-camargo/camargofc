@@ -505,7 +505,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 0
       },
       "campo": {
@@ -517,7 +517,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 7,
+        "jogos": 8,
         "gols": 0
       }
     },
@@ -1234,7 +1234,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 0,
+        "jogos": 1,
         "gols": 0
       },
       "campo": {
@@ -1246,7 +1246,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 25,
+        "jogos": 26,
         "gols": 1
       }
     },
@@ -2098,7 +2098,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 5,
+        "jogos": 6,
         "gols": 1
       },
       "campo": {
@@ -2110,7 +2110,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 7,
+        "jogos": 8,
         "gols": 1
       }
     },
@@ -2395,7 +2395,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 0
       },
       "campo": {
@@ -2407,7 +2407,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 4,
+        "jogos": 5,
         "gols": 0
       }
     },
@@ -3610,7 +3610,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 2,
+        "jogos": 3,
         "gols": 0
       },
       "campo": {
@@ -3622,7 +3622,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 6,
+        "jogos": 7,
         "gols": 0
       }
     },
@@ -3691,7 +3691,7 @@ window.CAMARGO_STATS = {
         "gols": 1
       },
       "futsal": {
-        "jogos": 3,
+        "jogos": 4,
         "gols": 1
       },
       "campo": {
@@ -3703,7 +3703,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 12,
+        "jogos": 13,
         "gols": 3
       }
     },
@@ -4096,8 +4096,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 2
       },
       "campo": {
         "jogos": 0,
@@ -4108,8 +4108,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 2
       }
     },
     {
@@ -4191,6 +4191,33 @@ window.CAMARGO_STATS = {
       "total": {
         "jogos": 2,
         "gols": 1
+      }
+    },
+    {
+      "jogador": "JONATAS VARELA",
+      "society": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "junior": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "futsal": {
+        "jogos": 1,
+        "gols": 0
+      },
+      "campo": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "areia": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "total": {
+        "jogos": 1,
+        "gols": 0
       }
     }
   ],
@@ -11263,7 +11290,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 0
       },
       "campo": {
@@ -11275,7 +11302,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 7,
+        "jogos": 8,
         "gols": 0
       }
     },
@@ -11459,7 +11486,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 0,
+        "jogos": 1,
         "gols": 0
       },
       "campo": {
@@ -11471,7 +11498,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 0
       }
     },
@@ -11795,7 +11822,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 0
       },
       "campo": {
@@ -11807,7 +11834,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 4,
+        "jogos": 5,
         "gols": 0
       }
     },
@@ -11991,8 +12018,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 2
       },
       "campo": {
         "jogos": 0,
@@ -12003,8 +12030,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 2
       }
     },
     {
@@ -12047,7 +12074,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 1
       },
       "campo": {
@@ -12059,7 +12086,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 1
       }
     },
@@ -12103,7 +12130,7 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 1
       },
       "campo": {
@@ -12115,8 +12142,64 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 1,
+        "jogos": 2,
         "gols": 1
+      }
+    },
+    {
+      "ano": 2026,
+      "jogador": "VICTOR SOARES (Gol)",
+      "society": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "junior": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "futsal": {
+        "jogos": 1,
+        "gols": 0
+      },
+      "campo": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "areia": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "total": {
+        "jogos": 1,
+        "gols": 0
+      }
+    },
+    {
+      "ano": 2026,
+      "jogador": "JONATAS VARELA",
+      "society": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "junior": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "futsal": {
+        "jogos": 1,
+        "gols": 0
+      },
+      "campo": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "areia": {
+        "jogos": 0,
+        "gols": 0
+      },
+      "total": {
+        "jogos": 1,
+        "gols": 0
       }
     }
   ],
