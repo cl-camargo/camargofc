@@ -1,5 +1,5 @@
 window.CAMARGO_STATS = {
-  "atualizadoAte": "26/11/2026",
+  "atualizadoAte": "02/12/2026",
   "anos": [
     2021,
     2022,
@@ -1693,8 +1693,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 2
       },
       "campo": {
         "jogos": 3,
@@ -1705,8 +1705,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 5,
-        "gols": 0
+        "jogos": 6,
+        "gols": 2
       }
     },
     {
@@ -4177,8 +4177,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 1
       },
       "campo": {
         "jogos": 0,
@@ -4189,8 +4189,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 1
       }
     }
   ],
@@ -11599,8 +11599,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 2
       },
       "campo": {
         "jogos": 3,
@@ -11611,8 +11611,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 5,
-        "gols": 0
+        "jogos": 6,
+        "gols": 2
       }
     },
     {
@@ -12075,8 +12075,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "futsal": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 1
       },
       "campo": {
         "jogos": 0,
@@ -12087,8 +12087,8 @@ window.CAMARGO_STATS = {
         "gols": 0
       },
       "total": {
-        "jogos": 1,
-        "gols": 0
+        "jogos": 2,
+        "gols": 1
       }
     },
     {
