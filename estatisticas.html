@@ -181,6 +181,31 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
 #estatisticas #jogosAccordion .cfc-mobile-match-info p{margin:4px 0;overflow-wrap:anywhere}
 }
 @media(min-width:769px){.cfc-mobile-match-info{display:none!important}}
+</style><style id="cfc-mobile-compact-v3">
+@media(max-width:768px){
+#estatisticas .container{padding-left:10px!important;padding-right:10px!important}
+#estatisticas .stats-section-item{padding:8px!important;margin-bottom:12px!important}
+#estatisticas .stats-section-panel{padding:8px!important}
+#estatisticas .stats-section-stack{gap:12px!important}
+#estatisticas .cfc-history-tabs{display:grid!important;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+#estatisticas .cfc-history-tabs button{padding:8px 4px;font-size:12px;line-height:1.2;min-height:36px}
+#estatisticas .jogos-accordion .jogos-acc-header{padding:8px!important;min-height:44px!important;gap:6px!important}
+#estatisticas .jogos-accordion .jogos-acc-titulo{font-size:12px!important;gap:7px!important;line-height:1.2}
+#estatisticas .jogos-accordion .jogos-acc-emoji{width:27px!important;height:27px!important;flex-basis:27px!important}
+#estatisticas .jogos-accordion .jogos-acc-emoji svg{width:17px;height:17px}
+#estatisticas .jogos-accordion .jogos-acc-meta{gap:6px!important}
+#estatisticas .jogos-accordion .jogos-acc-badge{font-size:10px!important;padding:3px 5px!important;letter-spacing:0!important}
+#estatisticas .jogos-accordion .jogos-acc-item{margin-bottom:6px!important}
+#estatisticas .stats-resumo{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:4px!important}
+#estatisticas .stats-resumo .jstat{padding:8px 4px!important;min-height:0!important}
+#estatisticas .stats-resumo .jstat-num{font-size:21px!important;line-height:1.15}
+#estatisticas .stats-resumo .stats-nome-destaque{font-size:13px!important;white-space:normal;overflow-wrap:anywhere}
+#estatisticas .stats-resumo .jstat-label{font-size:10px!important;letter-spacing:0!important;color:inherit!important;opacity:.85}
+#estatisticas .stats-filtros-diretos{gap:6px!important;padding:7px!important}
+#estatisticas .stats-filtros-diretos .stats-campo:has(select[id*="Modalidade"]),#estatisticas .stats-filtros-diretos .stats-campo:has(select[id*="modalidade"]){grid-column:1/-1}
+#estatisticas .stats-campo select,#estatisticas .stats-campo input{font-size:12px!important;padding:7px!important}
+#estatisticas .stats-campo{font-size:11px!important}
+}
 </style></head>
 <body class="camargo-interna">
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -245,7 +270,7 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
       <div class="jogos-acc-item">
         <button class="jogos-acc-header" aria-expanded="false" onclick="toggleAcc(this,'acc-campo')">
           <div class="jogos-acc-titulo">
-            <span class="jogos-acc-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m12 8 4 3-1.5 4.5h-5L8 11zM12 8V3M16 11l5-2M14.5 15.5l3 4M9.5 15.5l-3 4M8 11 3 9"/></svg></span> Campo (Futebol 11)
+            <span class="jogos-acc-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m12 8 4 3-1.5 4.5h-5L8 11zM12 8V3M16 11l5-2M14.5 15.5l3 4M9.5 15.5l-3 4M8 11 3 9"/></svg></span> Futebol de Campo
           </div>
           <div class="jogos-acc-meta">
             <span class="jogos-acc-badge">50 jogos</span>
@@ -298,7 +323,7 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
       <div class="jogos-acc-item">
         <button class="jogos-acc-header" aria-expanded="false" onclick="toggleAcc(this,'acc-society')">
           <div class="jogos-acc-titulo">
-            <span class="jogos-acc-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M3 9h4v6H3m18-6h-4v6h4"/><circle cx="12" cy="12" r="3"/></svg></span> Society (Futebol 7)
+            <span class="jogos-acc-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M3 9h4v6H3m18-6h-4v6h4"/><circle cx="12" cy="12" r="3"/></svg></span> Society - Camargo FC
           </div>
           <div class="jogos-acc-meta">
             <span class="jogos-acc-badge">113 jogos</span>
@@ -352,7 +377,7 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
       <div class="jogos-acc-item">
         <button class="jogos-acc-header" aria-expanded="false" onclick="toggleAcc(this,'acc-junior')">
           <div class="jogos-acc-titulo">
-            <span class="jogos-acc-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 3v6c0 4-4 7-8 9-4-2-8-5-8-9V6z"/><path d="m12 7 1.5 3 3.5.5-2.5 2.5.5 3.5-3-1.5-3 1.5.5-3.5L7 10.5l3.5-.5z"/></svg></span> Society / Camargo JR
+            <span class="jogos-acc-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 3v6c0 4-4 7-8 9-4-2-8-5-8-9V6z"/><path d="m12 7 1.5 3 3.5.5-2.5 2.5.5 3.5-3-1.5-3 1.5.5-3.5L7 10.5l3.5-.5z"/></svg></span> Society - Camargo JR
           </div>
           <div class="jogos-acc-meta">
             <span class="jogos-acc-badge">23 jogos</span>
@@ -514,7 +539,7 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
       <div class="jogos-acc-item">
         <button class="jogos-acc-header" aria-expanded="false" onclick="toggleAcc(this,'acc-feminino')">
           <div class="jogos-acc-titulo">
-            <span class="jogos-acc-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M12 15v7m-4-3h8M9 8l3-2 3 2-1 4h-4z"/></svg></span> Feminino
+            <span class="jogos-acc-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M12 15v7m-4-3h8M9 8l3-2 3 2-1 4h-4z"/></svg></span> Feminino - Society/Futsal/Areia
           </div>
           <div class="jogos-acc-meta">
             <span class="jogos-acc-badge">12 jogos</span>
@@ -594,7 +619,8 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
     </div>
 
     <div class="jogos-stats-bar stats-resumo" aria-live="polite">
-      <div class="jstat"><span class="jstat-num" id="resumoAtletas">0</span><span class="jstat-label">Jogadores</span></div>
+      <div class="jstat"><span class="jstat-num" id="resumoAtletas">0</span><span class="jstat-label">Atletas que jogaram</span></div>
+      <div class="jstat"><span class="jstat-num" id="resumoGoleadores">0</span><span class="jstat-label">Atletas com gols</span></div>
       <div class="jstat jstat-v"><span class="jstat-num stats-nome-destaque" id="resumoArtilheiro">—</span><span class="jstat-label">Artilheiro</span></div>
       <div class="jstat"><span class="jstat-num stats-nome-destaque" id="resumoMaisJogos">—</span><span class="jstat-label">Mais jogos</span></div>
     </div>
@@ -663,7 +689,7 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
 
 <script src="menu-loader.js?v=20261128-central"></script>
 <script src="jogos-data.js?v=20261203-6"></script>
-<script src="estatisticas-data.js?v=20261203-3"></script>
+<script src="estatisticas-data.js?v=20261203-7"></script>
 <script src="dashboard-estatisticas-v2.js?v=20261124-4" defer></script>
 <script>
 (function () {
@@ -703,12 +729,13 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
   }
   function renderJogadores() {
     var termo = normalizar(busca.value.trim());
-    var lista = registrosAtuais().map(function (item) {
+    var universo = registrosAtuais().map(function (item) {
       var valor = metrica(item);
       return { jogador: item.jogador, jogos: valor.jogos, gols: valor.gols };
     }).filter(function (item) {
-      return (ranking.value === "gols" ? item.gols > 0 : item.jogos > 0) && (!termo || normalizar(item.jogador).includes(termo));
+      return (!termo || normalizar(item.jogador).includes(termo));
     });
+    var lista = universo.filter(function(item){return ranking.value === "gols" ? item.gols > 0 : item.jogos > 0;});
     lista.sort(function (a, b) {
       if (ranking.value === "jogos") {
         return b.jogos - a.jogos || b.gols - a.gols || a.jogador.localeCompare(b.jogador, "pt-BR");
@@ -723,9 +750,10 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
       return "<tr class='" + classePodio.trim() + "'><td><span class='stats-pos'>" + (indice + 1) + "</span></td><td class='stats-jogador'>" + escapar(nome(item.jogador)) + "</td><td class='stats-gols'><strong>" + item.gols + "</strong></td><td class='stats-jogos'><strong>" + item.jogos + "</strong></td></tr>";
     }).join("");
     vazio.hidden = lista.length > 0;
-    var artilheiro = ranking.value === "gols" ? lista[0] : lista.slice().sort(function (a, b) { return b.gols - a.gols || a.jogos - b.jogos; })[0];
-    var maisJogos = lista.slice().sort(function (a, b) { return b.jogos - a.jogos || b.gols - a.gols; })[0];
-    document.getElementById("resumoAtletas").textContent = lista.length;
+    var artilheiro = universo.filter(function(item){return item.gols>0;}).sort(function (a, b) { return b.gols - a.gols || a.jogos - b.jogos; })[0];
+    var maisJogos = universo.filter(function(item){return item.jogos>0;}).sort(function (a, b) { return b.jogos - a.jogos || b.gols - a.gols; })[0];
+    document.getElementById("resumoAtletas").textContent = universo.filter(function(item){return item.jogos>0;}).length;
+    document.getElementById("resumoGoleadores").textContent = universo.filter(function(item){return item.gols>0;}).length;
     document.getElementById("resumoArtilheiro").textContent = artilheiro ? nome(artilheiro.jogador) : "—";
     document.getElementById("resumoMaisJogos").textContent = maisJogos ? nome(maisJogos.jogador) : "—";
     var modalidadeNome = dados.modalidades.find(function (item) { return item.id === modalidade.value; }).nome;
@@ -873,13 +901,13 @@ const players=data.totais.slice().sort((a,b)=>a.jogador.localeCompare(b.jogador,
 const playerRecords=new Map();data.registros.forEach(r=>{if(!playerRecords.has(r.jogador))playerRecords.set(r.jogador,[]);playerRecords.get(r.jogador).push(r);});
 function renderPlayers(){const term=norm($("cfcPlayerSearch").value),list=players.filter(p=>norm(p.jogador).includes(term));$("cfcPlayerCount").textContent=list.length+" atletas";$("cfcPlayerCards").innerHTML=list.map(p=>{const rows=(playerRecords.get(p.jogador)||[]).slice().sort((a,b)=>b.ano-a.ano).flatMap(r=>mods.filter(m=>r[m.id]&&(r[m.id].jogos||r[m.id].gols)).map(m=>[r.ano,m.nome,r[m.id].jogos,r[m.id].gols]));const totals=mods.filter(m=>p[m.id]&&(p[m.id].jogos||p[m.id].gols)).map(m=>[m.nome,p[m.id].jogos,p[m.id].gols]);return entry(title(p.jogador),p.total.jogos+" jogos · "+p.total.gols+" gols",'<h4>Total por modalidade</h4>'+table(["Modalidade","Jogos","Gols"],totals)+'<h4>Histórico por temporada</h4>'+(rows.length?table(["Ano","Modalidade","Jogos","Gols"],rows):'<p class="cfc-history-note">Sem detalhamento anual cadastrado.</p>'));}).join("")||"<p>Nenhum atleta encontrado.</p>";}
 $("cfcPlayerSearch").addEventListener("input",renderPlayers);renderPlayers();
-const labels={campo:"Futebol de campo",society:"Society",futsal:"Futsal",beach:"Beach Soccer",junior:"Camargo Junior",feminino:"Feminino"};
+const labels={campo:"Futebol de Campo",society:"Society - Camargo FC",futsal:"Futsal",beach:"Beach Soccer",junior:"Society - Camargo JR",feminino:"Feminino - Society/Futsal/Areia"};
 const aliases={"MILENA":"MILENA EC","MILENA FC":"MILENA EC","MITOS RESENHA":"MITOS FC","ATLAS":"SE ATLAS","TURMA DA TRIMIL":"TRHIMIL","CHICO RATO A":"CHICO RATO FC","CHICO RATO B":"CHICO RATO FC","CHICO RATO FC B":"CHICO RATO FC",'CAMARGO FC "C"':"CAMARGO FC","NOVA GERACAO B":"NOVA GERACAO","NOVA GERACAO JR":"NOVA GERACAO","MITOS":"MITOS FC","IBIS EC":"IBIS EC","CHICO RATO":"CHICO RATO FC","SPARTA":"SPARTA FC","AJAX":"AJAX FC","VILA REGINA":"VILA REGINA EC","ATL. PARAISENSE":"ATLETICO PARAISENSE","ATL PARAISENSE":"ATLETICO PARAISENSE","FINTA FC":"FINTA","CANSADOS FC (IFTO)":"CANSADOS FC"};
 const key=s=>aliases[norm(s)]||norm(s);
 const groups=new Map();
 Object.keys(labels).forEach(mod=>{document.querySelectorAll("#acc-"+mod+" tbody tr[data-res]").forEach(tr=>{const get=sel=>tr.querySelector(sel)?.textContent.trim()||"";const name=get(".td-adv"),score=get(".placar-badge").match(/(\d+)\s*[x×]\s*(\d+)/i),res=tr.dataset.res;if(!name||!score||!["V","E","D"].includes(res))return;const k=key(name);if(!groups.has(k))groups.set(k,[]);groups.get(k).push({mod,name,date:get(".td-data"),res,gf:+score[1],ga:+score[2],pen:get(".placar-penaltis"),comp:get(".td-tipo")==="—"?get(".td-local"):get(".td-tipo")});const cell=tr.querySelector(".td-adv");const b=document.createElement("button");b.type="button";b.className="cfc-history-link";b.textContent=name;b.onclick=()=>{switchView("data-match-view","opponents",matchPanels);$("cfcOpponentSearch").value=k;renderOpponents();const detail=$("cfcOpponentCards").querySelector("details");if(detail){detail.open=true;detail.scrollIntoView({block:"nearest"});}};cell.replaceChildren(b);});});
 function stats(rows){const s={V:0,E:0,D:0,gf:0,ga:0};rows.forEach(r=>{s[r.res]++;s.gf+=r.gf;s.ga+=r.ga;});return [rows.length,s.V,s.E,s.D,s.gf,s.ga,s.gf-s.ga,rows.length?((3*s.V+s.E)/(3*rows.length)*100).toFixed(1).replace(".",",")+"%":"—"];}
-function renderOpponents(){const term=norm($("cfcOpponentSearch").value),list=[...groups].filter(([k,rows])=>k.includes(term)||rows.some(r=>norm(r.name).includes(term))).sort((a,b)=>a[0].localeCompare(b[0],"pt-BR"));$("cfcOpponentCount").textContent=list.length+" adversários";$("cfcOpponentCards").innerHTML=list.map(([k,rows])=>{const total=stats(rows),name=k==="NOVA GERACAO"?"Nova Geração":title(rows.find(r=>norm(r.name)===k)?.name||k);const byMod=Object.keys(labels).filter(m=>rows.some(r=>r.mod===m)).map(m=>[labels[m],...stats(rows.filter(r=>r.mod===m))]);const dates=r=>r.date.split("/").reverse().join("");const matches=rows.slice().sort((a,b)=>dates(b).localeCompare(dates(a))).map(r=>[r.date,labels[r.mod],r.name,r.gf+" × "+r.ga,r.res,r.pen||"—",r.comp]);return entry(name,total[0]+" jogos · "+total[7],table(["Modalidade","J","V","E","D","GP","GC","SG","Aprov."],[...byMod,["Total",...total]])+entry("Ver partidas",rows.length+" registros",table(["Data","Modalidade","Adversário registrado","Placar","Res.","Pênaltis","Competição"],matches)));}).join("")||"<p>Nenhum adversário encontrado.</p>";}
+function renderOpponents(){const term=norm($("cfcOpponentSearch").value),list=[...groups].filter(([k,rows])=>k.includes(term)||rows.some(r=>norm(r.name).includes(term))).sort((a,b)=>a[0].localeCompare(b[0],"pt-BR"));$("cfcOpponentCount").textContent=list.length+" adversários";$("cfcOpponentCards").innerHTML=list.map(([k,rows])=>{const total=stats(rows),name=k==="NOVA GERACAO"?"Nova Geração":title(rows.find(r=>norm(r.name)===k)?.name||k).replace(/\b(Fc|Ec|Se|Fs|Jr|Jb|If to|Ifto|Nc|Get|Rc|App|Adezp|Tec|Pso|Cem|Atl)\b/gi,x=>x.toUpperCase());const byMod=Object.keys(labels).filter(m=>rows.some(r=>r.mod===m)).map(m=>[labels[m],...stats(rows.filter(r=>r.mod===m))]);const dates=r=>r.date.split("/").reverse().join("");const matches=rows.slice().sort((a,b)=>dates(b).localeCompare(dates(a))).map(r=>[r.date,labels[r.mod],r.name,r.gf+" × "+r.ga,r.res,r.pen||"—",r.comp]);return entry(name,total[0]+" jogos · "+total[7],table(["Modalidade","J","V","E","D","GP","GC","SG","Aprov."],[...byMod,["Total",...total]])+entry("Ver partidas",rows.length+" registros",table(["Data","Modalidade","Adversário registrado","Placar","Res.","Pênaltis","Competição"],matches)));}).join("")||"<p>Nenhum adversário encontrado.</p>";}
 $("cfcOpponentSearch").addEventListener("input",renderOpponents);renderOpponents();
 })();
 </script>
