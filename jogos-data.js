@@ -39,7 +39,7 @@
       const total = partidas.length;
       const valores = [
         String(total), String(totais.V), String(totais.E), String(totais.D),
-        golsPro + '×' + golsContra,
+        String(golsPro), String(golsContra), String(golsPro-golsContra),
         total ? ((totais.V * 3 + totais.E) / (total * 3) * 100).toFixed(1).replace('.', ',') + '%' : '0%'
       ];
       if (indicadores.length === valores.length && placaresValidos === total) {
