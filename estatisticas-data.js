@@ -15,11 +15,11 @@ window.CAMARGO_STATS = {
     },
     {
       "id": "society",
-      "nome": "Society"
+      "nome":"Society - Camargo FC"
     },
     {
       "id": "junior",
-      "nome": "Time Junior de Society"
+      "nome":"Society - Camargo JR"
     },
     {
       "id": "futsal",
@@ -31,7 +31,7 @@ window.CAMARGO_STATS = {
     },
     {
       "id": "areia",
-      "nome": "Futebol de Areia"
+      "nome":"Beach Soccer"
     }
   ],
   "totais": [
@@ -1764,7 +1764,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO BATISTA",
+      "jogador": "JOÃO BATISTA",
       "society": {
         "jogos": 26,
         "gols": 5
@@ -1791,7 +1791,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO PEDRO MARCAL",
+      "jogador": "JOÃO PEDRO MARCAL",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -1818,7 +1818,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO MARCELO",
+      "jogador": "JOÃO MARCELO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -1845,7 +1845,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO PAULO",
+      "jogador": "JOÃO PAULO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -1872,7 +1872,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO PEDRO (JAU)",
+      "jogador": "JOÃO PEDRO (JAU)",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -1926,7 +1926,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO RICARDO 'TRACAJÁ'",
+      "jogador": "JOÃO RICARDO 'TRACAJÁ'",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -1953,7 +1953,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO VICTOR MILHOMEM",
+      "jogador": "JOÃO VICTOR MILHOMEM",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -1980,7 +1980,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO VICTOR MOTA",
+      "jogador": "JOÃO VICTOR MOTA",
       "society": {
         "jogos": 6,
         "gols": 0
@@ -2142,7 +2142,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "JOAO VITOR COLOMBIANO",
+      "jogador": "JOÃO VITOR COLOMBIANO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -5036,7 +5036,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2021,
-      "jogador": "JOAO BATISTA",
+      "jogador": "JOÃO BATISTA",
       "society": {
         "jogos": 14,
         "gols": 3
@@ -5064,7 +5064,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2021,
-      "jogador": "JOAO VICTOR MILHOMEM",
+      "jogador": "JOÃO VICTOR MILHOMEM",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -5092,7 +5092,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2021,
-      "jogador": "JOAO VICTOR MOTA",
+      "jogador": "JOÃO VICTOR MOTA",
       "society": {
         "jogos": 6,
         "gols": 0
@@ -6688,7 +6688,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "JOAO BATISTA",
+      "jogador": "JOÃO BATISTA",
       "society": {
         "jogos": 10,
         "gols": 2
@@ -6716,7 +6716,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "JOAO RICARDO 'TRACAJÁ'",
+      "jogador": "JOÃO RICARDO 'TRACAJÁ'",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -6744,7 +6744,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "JOAO VICTOR MILHOMEM",
+      "jogador": "JOÃO VICTOR MILHOMEM",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -6772,7 +6772,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "JOAO VICTOR MOTA",
+      "jogador": "JOÃO VICTOR MOTA",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -8452,7 +8452,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "JOAO BATISTA",
+      "jogador": "JOÃO BATISTA",
       "society": {
         "jogos": 2,
         "gols": 0
@@ -8480,7 +8480,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "JOAO RICARDO 'TRACAJÁ'",
+      "jogador": "JOÃO RICARDO 'TRACAJÁ'",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -8508,7 +8508,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "JOAO VICTOR MILHOMEM",
+      "jogador": "JOÃO VICTOR MILHOMEM",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -8620,7 +8620,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2023,
-      "jogador": "JOAO VITOR COLOMBIANO",
+      "jogador": "JOÃO VITOR COLOMBIANO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -10692,7 +10692,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2025,
-      "jogador": "JOAO PEDRO MARCAL",
+      "jogador": "JOÃO PEDRO MARCAL",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -11644,7 +11644,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "JOAO PEDRO MARCAL",
+      "jogador": "JOÃO PEDRO MARCAL",
       "society": {
         "jogos": 1,
         "gols": 0
@@ -11672,7 +11672,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "JOAO MARCELO",
+      "jogador": "JOÃO MARCELO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -11700,7 +11700,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "JOAO PAULO",
+      "jogador": "JOÃO PAULO",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -11728,7 +11728,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2026,
-      "jogador": "JOAO PEDRO (JAU)",
+      "jogador": "JOÃO PEDRO (JAU)",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -12233,7 +12233,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2021,
-      "jogador": "JOAO VICTOR MOTA",
+      "jogador": "JOÃO VICTOR MOTA",
       "golsSofridos": 23,
       "jogosNoGol": 6,
       "minutos": 240,
