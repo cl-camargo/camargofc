@@ -945,7 +945,7 @@ table.querySelectorAll('tbody tr[data-res]').forEach(function(tr){
 const get=k=>tr.querySelector('.'+k);
 const make=(k,t)=>{const td=document.createElement('td');td.className=k;td.textContent=t;return td};
 const own=make('td-own',body.id==='acc-junior'?'Camargo JR':'Camargo FC');
-const pen=make('td-pen','—');const original=tr.querySelector('.placar-penaltis');if(original){pen.textContent='';pen.append(original.cloneNode(true));original.classList.add('cfc-pen-mobile');}
+const pen=make('td-pen','—');const original=tr.querySelector('.placar-penaltis');if(original){pen.textContent='';const copy=original.cloneNode(true);copy.textContent=copy.textContent.replace(/^Pên\.\s*/i,'');pen.append(copy);original.classList.add('cfc-pen-mobile');}
 const tag=tr.querySelector('.res-pill');if(tag){tag.textContent=tr.dataset.res;tag.title={V:'Vitória',E:'Empate',D:'Derrota'}[tr.dataset.res];tag.setAttribute('aria-label',tag.title);}
 if(body.id==='acc-feminino'&&get('td-tipo').textContent.trim()==='—'){get('td-tipo').textContent=get('td-local').textContent;get('td-local').textContent='—';}
 [get('td-num'),get('td-data'),own,get('td-placar'),get('td-adv'),get('td-res'),pen,get('td-tipo'),get('td-local'),get('cfc-mobile-match-info')].filter(Boolean).forEach(td=>tr.append(td));
