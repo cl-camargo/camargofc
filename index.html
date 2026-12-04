@@ -107,7 +107,14 @@ body{background:#101010;color:#f5f5f5}
 <style id="hero-slogan-20261128">.v2-hero h1{font-size:clamp(2.7rem,4.7vw,4.7rem);max-width:850px;letter-spacing:.015em}.v2-hero h1 span{letter-spacing:.015em}.v2-hero p{font-weight:600}@media(max-width:780px){.v2-hero h1{font-size:clamp(2.5rem,7vw,4rem);max-width:100%}}</style>
 <style id="hero-balanced-20261128">.v2-hero-inner{min-width:0}.v2-hero h1{width:min(100%,650px);max-width:100%;text-align:left!important;text-align-last:auto!important}.v2-hero h1 .hero-line{display:block;white-space:nowrap;text-align:left;text-align-last:auto;letter-spacing:.015em}.v2-hero h1 .hero-line-white{color:inherit}.v2-hero p{width:auto;max-width:650px;font-family:inherit;font-size:clamp(1.1rem,2.1vw,1.65rem);font-weight:500;line-height:1.4;text-transform:none;text-align:left!important;text-align-last:auto!important;letter-spacing:.01em}</style>
 <script>document.addEventListener('DOMContentLoaded',()=>{const h=document.getElementById('v2-main-title');if(!h)return;const lines=[...h.querySelectorAll('.hero-line')];function fit(){const width=h.clientWidth;if(!width)return;for(const line of lines){line.style.fontSize='100px';line.style.width='max-content';const natural=line.getBoundingClientRect().width;line.style.fontSize=(100*width/natural)+'px';line.style.width='';}}fit();document.fonts.ready.then(fit);window.addEventListener('resize',fit);});</script>
-</head>
+<style>
+#noticias .v2-card{border-radius:8px;overflow:hidden;border-left:4px solid #c0192e}
+#noticias .v2-card-body{padding:18px}
+#noticias .v2-card h3{text-align:left!important;margin:8px 0;line-height:1.18}
+#noticias .v2-card .v2-news-desc{text-align:left!important;font-weight:400!important;hyphens:none;line-height:1.5;margin:8px 0 0}
+#noticias .v2-card-body::after{content:"Leia mais →";display:block;color:#e04b60;font-size:.85rem;font-weight:700;margin-top:12px}
+@media(max-width:600px){#noticias .v2-card-body{padding:14px}#noticias .v2-card h3{font-size:1.45rem}#noticias .v2-grid{gap:12px}}
+</style></head>
 <body>
 <div id="site-menu">
 <!-- NAV -->
