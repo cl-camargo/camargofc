@@ -144,7 +144,7 @@ window.CAMARGO_STATS = {
       }
     },
     {
-      "jogador": "ANDRE (CJR)",
+      "jogador": "ANDRÉ (CAIAQUE)",
       "society": {
         "jogos": 0,
         "gols": 0
@@ -6072,7 +6072,7 @@ window.CAMARGO_STATS = {
     },
     {
       "ano": 2022,
-      "jogador": "ANDRE (CJR)",
+      "jogador": "ANDRÉ (CAIAQUE)",
       "society": {
         "jogos": 0,
         "gols": 0
