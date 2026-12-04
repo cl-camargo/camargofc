@@ -18,7 +18,7 @@ for(const box of document.querySelectorAll('#gal-atletas .historico-dados[data-a
  ['Modalidade','Jogos','Gols'].forEach(v=>hr.append(el('th','',v)));head.append(hr);table.append(head);
  const body=el('tbody');
  for(const [key,label] of mods){const m=p[key];if(!m||(!m.jogos&&!m.gols))continue;const tr=el('tr');[label,m.jogos,m.gols].forEach(v=>tr.append(el('td','',v)));body.append(tr);}
- table.append(body);box.replaceChildren(totals,el('p','historico-media','Média de gols por partida: '+(p.total.jogos?fmt.format(p.total.gols/p.total.jogos):'—')),table);
+ table.append(body);box.replaceChildren(totals);if(!g.length&&!/\(gol\)/i.test(name))box.append(el('p','historico-media','Média de gols por partida: '+(p.total.jogos?fmt.format(p.total.gols/p.total.jogos):'—')));box.append(table);
  if(g.length){const gt=el('table','historico-modalidades'),gb=el('tbody');const row=(label,v)=>{const tr=el('tr');tr.append(el('td','',label),el('td','',v));gb.append(tr);};row('Jogos como goleiro',jogosGol);if(name==='GUTHIERRE (Gol)')row('Jogos como jogador de linha',p.total.jogos-jogosGol);row('Gols sofridos',sofridos);row('Média de gols sofridos',jogosGol?fmt.format(sofridos/jogosGol):'—');gt.append(gb);box.append(gt);}
 }
 })();
