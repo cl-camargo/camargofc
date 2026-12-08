@@ -681,7 +681,7 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
           </label>
         </div>
         <p class="stats-goalie-context" id="goleirosContexto">Total histórico · todas as modalidades · ranking por jogos</p>
-        <p class="stats-goalie-note" id="goleirosNota" hidden>Jogos no gol confirmados quando disponíveis; demais registros podem ser estimados pelas participações. Gols e minutos são exibidos apenas quando completos para o período e modalidade selecionados.</p>
+        <p class="stats-goalie-note" id="goleirosNota" hidden>Jogos no gol confirmados quando disponíveis; demais registros podem ser estimados pelas participações. Gols são exibidos quando completos. Minutos com * representam subtotal confirmado, com registros ainda sem duração; — indica ausência de dados.</p>
         <div class="tabela-wrap stats-tabela-wrap" id="goleirosTabelaWrap">
           <table class="jogos-tabela stats-tabela stats-goalkeeper-table">
             <thead>
@@ -803,17 +803,17 @@ body.camargo-interna #conteudo #estatisticas .stats-section-number{font-family:I
       var detalhe=modalidadeId==="todas"?item:item.detalhesPorModalidade?.[modalidadeId];
       var jogos=modalidadeId==="todas"?item.jogosNoGol:(detalhe?.jogosNoGol ?? (item.jogosPorModalidade ? (item.jogosPorModalidade[modalidadeId]||0) : Math.min(item.jogosNoGol, dados.registros.find(r=>r.ano===item.ano&&r.jogador===item.jogador)?.[modalidadeId]?.jogos||0)));
       if(!jogos)return;
-      var a=agrupados[chave]||(agrupados[chave]={jogador:nomeLimpo,jogosNoGol:0,golsSofridos:0,minutos:0,possuiMinutos:true,possuiGols:true});
+      var a=agrupados[chave]||(agrupados[chave]={jogador:nomeLimpo,jogosNoGol:0,golsSofridos:0,minutos:0,possuiMinutos:true,temMinutos:false,possuiGols:true});
       a.jogosNoGol+=jogos;
       if(detalhe?.golsSofridos==null)a.possuiGols=false;else a.golsSofridos+=Number(detalhe.golsSofridos);
-      if(detalhe?.minutos==null)a.possuiMinutos=false;else a.minutos+=Number(detalhe.minutos);
+      if(detalhe?.minutos==null)a.possuiMinutos=false;else {a.minutos+=Number(detalhe.minutos);a.temMinutos=true;}
     });
     var lista=Object.values(agrupados).filter(item=>item.jogosNoGol>0&&(!termo||normalizar(item.jogador).includes(termo))).sort((a,b)=>b.jogosNoGol-a.jogosNoGol||a.jogador.localeCompare(b.jogador,"pt-BR"));
 
     goleirosCorpo.innerHTML = lista.map(function (item, indice) {
       var classePodio = indice < 3 ? "stats-top-" + (indice + 1) : "";
       var detalhar = true;
-      var minutos = detalhar && item.possuiMinutos ? item.minutos : "—";
+      var minutos = item.temMinutos ? item.minutos + (item.possuiMinutos ? "" : " *") : "—";
       var golsSofridos = item.possuiGols ? item.golsSofridos : "—";
       var media = item.possuiGols && item.jogosNoGol ? (item.golsSofridos / item.jogosNoGol).toFixed(2).replace(".", ",") : "—";
       return "<tr class='" + classePodio + "'><td><span class='stats-pos'>" + (indice + 1) + "</span></td><td class='stats-jogador'>" + escapar(item.jogador) + "</td><td><strong>" + item.jogosNoGol + "</strong></td><td>" + golsSofridos + "</td><td>" + minutos + "</td><td>" + media + "</td></tr>";
