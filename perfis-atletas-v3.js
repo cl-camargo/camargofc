@@ -37,6 +37,8 @@ table.appendChild(tbody);info.appendChild(table);
 var years=records.filter(r=>norm(r.jogador)===norm(player.jogador)&&r.total?.jogos>0).sort((a,b)=>b.ano-a.ano);
 if(years.length){var y=document.createElement("h3");y.textContent="Temporadas registradas";info.appendChild(y);var ul=document.createElement("ul");years.forEach(r=>{var li=document.createElement("li");li.textContent=r.ano+" — "+r.total.jogos+" jogos · "+r.total.gols+" gols";ul.appendChild(li);});info.appendChild(ul);}
 }else{var note=document.createElement("p");note.className="cfc-player-note";note.textContent=matches.length>1?"Nome com mais de um registro oficial. Consulte a tabela para identificar o atleta.":"Não há correspondência exata com a base histórica; os números não foram atribuídos automaticamente.";info.appendChild(note);}
+var gk=(stats.goleiros||[]).filter(g=>norm(g.jogador)===canonical&&g.ano===2026&&g.detalhesPorModalidade?.futsal);
+if(gk.length){var gh=document.createElement("h3");gh.textContent="Goleiro — Futsal 2026";info.appendChild(gh);var gr=document.createElement("div");gr.className="cfc-player-stats";var gs=gk[0].detalhesPorModalidade.futsal;gr.append(cell("Jogos no gol",gs.jogosNoGol),cell("Minutos",gs.minutos),cell("Gols sofridos",gs.golsSofridos),cell("Média por jogo",(gs.golsSofridos/gs.jogosNoGol).toFixed(2).replace(".",",")));info.appendChild(gr);}
 var foot=document.createElement("p");foot.className="cfc-player-source";foot.textContent="Atualizado até "+(stats.atualizadoAte||"data não informada")+".";info.appendChild(foot);
 body.appendChild(info);dialog.showModal();
 }
